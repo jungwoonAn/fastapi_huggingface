@@ -1,0 +1,27 @@
+Why were dinosaurs able to become fossils?
+Source: SBS News
+Original link: https://news.sbs.co.kr/news/endPage.do?news_id=N1007789024&plink=COPYPASTE&cooper=SBSNEWSEND
+
+Collagen, one of the most abundant proteins in animals, easily degrades when exposed to water.
+
+So how did dinosaur collagen survive tens of millions of years and remain as a fossil?
+
+Research has revealed that the reason is that atomic-electron interactions within collagen peptide bonds protect amino acids from water molecule attack.
+
+On the 5th, a team led by Professor Ronald Raines of the Massachusetts Institute of Technology (MIT) in the United States announced in the American Chemical Society journal ACS Central Science that in dinosaur collagen peptide bonds, two extra electrons from the double-bonded oxygen are shared with neighboring peptide bonds, preventing water molecules from attaching to the collagen, thereby increasing its stability.
+
+The research team explained that intact collagen was detected in dinosaur fossils dating back tens of millions of years, likely because these atomic-electron interactions within amino acid peptides protect collagen, which is vulnerable to hydrolysis.
+
+Collagen is a protein that forms connective tissues such as skin, cartilage, and bone. Its amino acid chains, called protein strands, are interwoven into triple helices to form a strong, fibrous substance.
+
+However, the peptide bonds that connect amino acids are easily hydrolyzed when exposed to water, resulting in a half-life of only 500 years in an aqueous environment.
+
+This means that after 3,500 years of exposure to water, more than 99% of the amino acids will be degraded and disappear.
+
+However, dinosaur collagen was extracted from Tyrannosaurus bones dating back 68 million years and was also detected in a Lufengosaurus skeleton dating back 159 million years, surprising scientists.
+
+The research team noted that while several hypotheses have previously been proposed to explain the resistance of collagen to hydrolysis, they lacked the physical and chemical basis for explaining the collagen preserved in dinosaur bones.
+
+In this study, they used experiments and computer modeling to create small-molecule mimics of collagen peptides and investigate their behavior, particularly analyzing the interactions between carbonyl groups (C=O), where carbon and oxygen are linked by double bonds.
+Source: SBS News
+Original link: https://news.sbs.co.kr/news/endPage.do?news_id=N1007789024&plink=COPYPASTE&cooper=SBSNEWSEND

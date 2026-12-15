@@ -1,0 +1,11 @@
+accelerate==1.16.0
+fastapi==0.165.0
+pip==26.3.1
+python-multipart==0.0.34
+sacremoses==0.2.0
+sentencepiece==0.2.3
+torch==2.15.0
+torchaudio==2.11.1
+torchvision==0.29.2
+transformers==5.27.1
+uvicorn==0.54.0
